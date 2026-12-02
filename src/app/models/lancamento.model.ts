@@ -1,4 +1,3 @@
-
 export interface LancamentoRequest {
   descricao: string;
   valor: number;
